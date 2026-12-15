@@ -1,0 +1,12 @@
+{
+    "dataset": "WLASL300",
+    "classes": 300,
+    "annotations": 5117,
+    "available_videos": 2654,
+    "missing_videos": 2463,
+    "split_distribution": {
+        "train": 1883,
+        "val": 449,
+        "test": 322
+    }
+}

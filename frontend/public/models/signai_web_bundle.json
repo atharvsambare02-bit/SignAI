@@ -1,0 +1,659 @@
+{
+  "format": "signai-web-v1",
+  "weights_file": "/models/hands_cnn_top50_weights.bin",
+  "mediapipe_task": "/models/hand_landmarker.task",
+  "total_floats": 384050,
+  "tensors": {
+    "conv1_w": {
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "offset": 0,
+      "length": 49152
+    },
+    "conv1_b": {
+      "shape": [
+        128
+      ],
+      "offset": 49152,
+      "length": 128
+    },
+    "conv2_w": {
+      "shape": [
+        256,
+        128,
+        3
+      ],
+      "offset": 49280,
+      "length": 98304
+    },
+    "conv2_b": {
+      "shape": [
+        256
+      ],
+      "offset": 147584,
+      "length": 256
+    },
+    "conv3_w": {
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "offset": 147840,
+      "length": 196608
+    },
+    "conv3_b": {
+      "shape": [
+        256
+      ],
+      "offset": 344448,
+      "length": 256
+    },
+    "fc1_w": {
+      "shape": [
+        128,
+        256
+      ],
+      "offset": 344704,
+      "length": 32768
+    },
+    "fc1_b": {
+      "shape": [
+        128
+      ],
+      "offset": 377472,
+      "length": 128
+    },
+    "fc2_w": {
+      "shape": [
+        50,
+        128
+      ],
+      "offset": 377600,
+      "length": 6400
+    },
+    "fc2_b": {
+      "shape": [
+        50
+      ],
+      "offset": 384000,
+      "length": 50
+    }
+  },
+  "hands_mean": [
+    0.07659072428941727,
+    -0.4843135476112366,
+    -0.28595656156539917
+  ],
+  "hands_std": [
+    0.7426815032958984,
+    0.9288408756256104,
+    0.2926240563392639
+  ],
+  "top50_glosses": [
+    "computer",
+    "before",
+    "who",
+    "corn",
+    "brother",
+    "man",
+    "thin",
+    "family",
+    "thursday",
+    "bed",
+    "graduate",
+    "environment",
+    "example",
+    "bowling",
+    "change",
+    "cool",
+    "basketball",
+    "help",
+    "woman",
+    "learn",
+    "mother",
+    "cousin",
+    "tall",
+    "candy",
+    "dark",
+    "different",
+    "play",
+    "son",
+    "later",
+    "doctor",
+    "drink",
+    "government",
+    "hat",
+    "hearing",
+    "hot",
+    "last",
+    "no",
+    "orange",
+    "paper",
+    "short",
+    "study",
+    "pink",
+    "check",
+    "beard",
+    "why",
+    "apple",
+    "call",
+    "write",
+    "trade",
+    "because"
+  ],
+  "top_classes": [
+    61,
+    21,
+    285,
+    66,
+    30,
+    160,
+    264,
+    100,
+    265,
+    20,
+    121,
+    98,
+    99,
+    28,
+    45,
+    64,
+    15,
+    131,
+    290,
+    151,
+    167,
+    69,
+    256,
+    37,
+    76,
+    83,
+    201,
+    245,
+    149,
+    86,
+    90,
+    120,
+    125,
+    129,
+    135,
+    147,
+    175,
+    186,
+    190,
+    234,
+    252,
+    198,
+    48,
+    18,
+    286,
+    5,
+    35,
+    292,
+    269,
+    19
+  ],
+  "defaults": {
+    "confidence_threshold": 0.5,
+    "smoothing_window": 3,
+    "sequence_length": 16,
+    "input_features": 128
+  },
+  "vocabulary": [
+    {
+      "output_index": 0,
+      "original_wlasl_index": 61,
+      "gloss": "computer"
+    },
+    {
+      "output_index": 1,
+      "original_wlasl_index": 21,
+      "gloss": "before"
+    },
+    {
+      "output_index": 2,
+      "original_wlasl_index": 285,
+      "gloss": "who"
+    },
+    {
+      "output_index": 3,
+      "original_wlasl_index": 66,
+      "gloss": "corn"
+    },
+    {
+      "output_index": 4,
+      "original_wlasl_index": 30,
+      "gloss": "brother"
+    },
+    {
+      "output_index": 5,
+      "original_wlasl_index": 160,
+      "gloss": "man"
+    },
+    {
+      "output_index": 6,
+      "original_wlasl_index": 264,
+      "gloss": "thin"
+    },
+    {
+      "output_index": 7,
+      "original_wlasl_index": 100,
+      "gloss": "family"
+    },
+    {
+      "output_index": 8,
+      "original_wlasl_index": 265,
+      "gloss": "thursday"
+    },
+    {
+      "output_index": 9,
+      "original_wlasl_index": 20,
+      "gloss": "bed"
+    },
+    {
+      "output_index": 10,
+      "original_wlasl_index": 121,
+      "gloss": "graduate"
+    },
+    {
+      "output_index": 11,
+      "original_wlasl_index": 98,
+      "gloss": "environment"
+    },
+    {
+      "output_index": 12,
+      "original_wlasl_index": 99,
+      "gloss": "example"
+    },
+    {
+      "output_index": 13,
+      "original_wlasl_index": 28,
+      "gloss": "bowling"
+    },
+    {
+      "output_index": 14,
+      "original_wlasl_index": 45,
+      "gloss": "change"
+    },
+    {
+      "output_index": 15,
+      "original_wlasl_index": 64,
+      "gloss": "cool"
+    },
+    {
+      "output_index": 16,
+      "original_wlasl_index": 15,
+      "gloss": "basketball"
+    },
+    {
+      "output_index": 17,
+      "original_wlasl_index": 131,
+      "gloss": "help"
+    },
+    {
+      "output_index": 18,
+      "original_wlasl_index": 290,
+      "gloss": "woman"
+    },
+    {
+      "output_index": 19,
+      "original_wlasl_index": 151,
+      "gloss": "learn"
+    },
+    {
+      "output_index": 20,
+      "original_wlasl_index": 167,
+      "gloss": "mother"
+    },
+    {
+      "output_index": 21,
+      "original_wlasl_index": 69,
+      "gloss": "cousin"
+    },
+    {
+      "output_index": 22,
+      "original_wlasl_index": 256,
+      "gloss": "tall"
+    },
+    {
+      "output_index": 23,
+      "original_wlasl_index": 37,
+      "gloss": "candy"
+    },
+    {
+      "output_index": 24,
+      "original_wlasl_index": 76,
+      "gloss": "dark"
+    },
+    {
+      "output_index": 25,
+      "original_wlasl_index": 83,
+      "gloss": "different"
+    },
+    {
+      "output_index": 26,
+      "original_wlasl_index": 201,
+      "gloss": "play"
+    },
+    {
+      "output_index": 27,
+      "original_wlasl_index": 245,
+      "gloss": "son"
+    },
+    {
+      "output_index": 28,
+      "original_wlasl_index": 149,
+      "gloss": "later"
+    },
+    {
+      "output_index": 29,
+      "original_wlasl_index": 86,
+      "gloss": "doctor"
+    },
+    {
+      "output_index": 30,
+      "original_wlasl_index": 90,
+      "gloss": "drink"
+    },
+    {
+      "output_index": 31,
+      "original_wlasl_index": 120,
+      "gloss": "government"
+    },
+    {
+      "output_index": 32,
+      "original_wlasl_index": 125,
+      "gloss": "hat"
+    },
+    {
+      "output_index": 33,
+      "original_wlasl_index": 129,
+      "gloss": "hearing"
+    },
+    {
+      "output_index": 34,
+      "original_wlasl_index": 135,
+      "gloss": "hot"
+    },
+    {
+      "output_index": 35,
+      "original_wlasl_index": 147,
+      "gloss": "last"
+    },
+    {
+      "output_index": 36,
+      "original_wlasl_index": 175,
+      "gloss": "no"
+    },
+    {
+      "output_index": 37,
+      "original_wlasl_index": 186,
+      "gloss": "orange"
+    },
+    {
+      "output_index": 38,
+      "original_wlasl_index": 190,
+      "gloss": "paper"
+    },
+    {
+      "output_index": 39,
+      "original_wlasl_index": 234,
+      "gloss": "short"
+    },
+    {
+      "output_index": 40,
+      "original_wlasl_index": 252,
+      "gloss": "study"
+    },
+    {
+      "output_index": 41,
+      "original_wlasl_index": 198,
+      "gloss": "pink"
+    },
+    {
+      "output_index": 42,
+      "original_wlasl_index": 48,
+      "gloss": "check"
+    },
+    {
+      "output_index": 43,
+      "original_wlasl_index": 18,
+      "gloss": "beard"
+    },
+    {
+      "output_index": 44,
+      "original_wlasl_index": 286,
+      "gloss": "why"
+    },
+    {
+      "output_index": 45,
+      "original_wlasl_index": 5,
+      "gloss": "apple"
+    },
+    {
+      "output_index": 46,
+      "original_wlasl_index": 35,
+      "gloss": "call"
+    },
+    {
+      "output_index": 47,
+      "original_wlasl_index": 292,
+      "gloss": "write"
+    },
+    {
+      "output_index": 48,
+      "original_wlasl_index": 269,
+      "gloss": "trade"
+    },
+    {
+      "output_index": 49,
+      "original_wlasl_index": 19,
+      "gloss": "because"
+    }
+  ],
+  "project_metadata": {
+    "model_architecture": {
+      "name": "HandsCNN50 (Temporal 1D-CNN)",
+      "framework": "PyTorch",
+      "torch_version": "2.15.0",
+      "device": "cpu",
+      "parameter_count": 385330,
+      "checkpoint_file": "hands_cnn_top50_best.pt",
+      "checkpoint_epoch": 25,
+      "checkpoint_val_macro_f1": 0.5586666666666666,
+      "sequence_length": 16,
+      "features_per_frame": 128,
+      "input_shape": [
+        16,
+        128
+      ],
+      "num_classes": 50,
+      "layers": [
+        {
+          "stage": "Input Tensor",
+          "shape": "(Batch, 16, 128) -> transpose -> (Batch, 128, 16)"
+        },
+        {
+          "stage": "Conv1D Block 1",
+          "spec": "Conv1d(128\u2192128, k=3, p=1) + BatchNorm1d + ReLU + Dropout(0.25)"
+        },
+        {
+          "stage": "Conv1D Block 2",
+          "spec": "Conv1d(128\u2192256, k=3, p=1) + BatchNorm1d + ReLU + Dropout(0.25)"
+        },
+        {
+          "stage": "Conv1D Block 3",
+          "spec": "Conv1d(256\u2192256, k=3, p=1) + BatchNorm1d + ReLU"
+        },
+        {
+          "stage": "Temporal Pooling",
+          "spec": "AdaptiveAvgPool1d(1) + Flatten() \u2192 (Batch, 256)"
+        },
+        {
+          "stage": "Classifier Head",
+          "spec": "Linear(256\u2192128) + ReLU + Dropout(0.40) + Linear(128\u219250)"
+        }
+      ]
+    },
+    "preprocessing": {
+      "hand_landmarker_model": "hand_landmarker.task",
+      "num_hands": 2,
+      "landmarks_per_hand": 21,
+      "coordinates_per_landmark": 3,
+      "presence_indicators": 2,
+      "feature_formula": "2 \u00d7 21 \u00d7 3 + 2 = 128",
+      "spatial_sorting": "Left-to-right by wrist x-coordinate (landmark 0)",
+      "coordinate_normalization": "Wrist-relative translation (hand - hand[0]) and palm scale (||hand[9]||, min=0.01)",
+      "standardization": "Training-only Z-score ((hand - hands_mean) / hands_std) from hands_mean.npy & hands_std.npy",
+      "missing_hand_handling": "Zero-filled coordinates with presence indicator set to 0.0",
+      "hands_mean": [
+        0.07659072428941727,
+        -0.4843135476112366,
+        -0.28595656156539917
+      ],
+      "hands_std": [
+        0.7426815032958984,
+        0.9288408756256104,
+        0.2926240563392639
+      ],
+      "config": {
+        "dataset": "WLASL300_custom_frequency_selected",
+        "num_classes": 300,
+        "num_videos": 2172,
+        "num_frames": 16,
+        "modalities": [
+          "hands",
+          "pose",
+          "face",
+          "blendshapes"
+        ],
+        "hand_normalization": "wrist_relative_and_palm_scale",
+        "pose_normalization": "hip_centered_and_torso_scaled",
+        "face_normalization": "eye_centered_and_inter_eye_scaled",
+        "blendshapes_normalization": "original_0_to_1_range",
+        "missing_detection_handling": "zero_filled_with_presence_masks",
+        "splits": {
+          "train": 1536,
+          "val": 355,
+          "test": 281
+        }
+      }
+    },
+    "dataset": {
+      "name": "WLASL (Word-Level American Sign Language)",
+      "subset": "Top-50 most frequent glosses from WLASL300",
+      "dataset_config": {
+        "dataset": "WLASL300",
+        "source": "WLASL",
+        "number_of_classes": 300,
+        "number_of_instances": 2654,
+        "class_selection": "Top 300 by annotation count",
+        "label_mapping": "class_to_idx.json",
+        "splits": [
+          "train",
+          "val",
+          "test"
+        ],
+        "video_format": "mp4"
+      },
+      "quality_report": {
+        "dataset": "WLASL300",
+        "classes": 300,
+        "annotations": 5117,
+        "available_videos": 2654,
+        "missing_videos": 2463,
+        "split_distribution": {
+          "train": 1883,
+          "val": 449,
+          "test": 322
+        }
+      },
+      "training_config_summary": {
+        "dataset": "WLASL300_custom_frequency_selected",
+        "num_classes": 300,
+        "num_frames": 16,
+        "batch_size": 16,
+        "seed": 42,
+        "device": "mps",
+        "train_samples": 1536,
+        "val_samples": 355,
+        "test_samples": 281,
+        "normalization": "training_only",
+        "modalities": [
+          "hands",
+          "pose",
+          "face",
+          "blendshapes"
+        ]
+      },
+      "top50_split": {
+        "train": 346,
+        "validation": 74,
+        "test": 75
+      }
+    },
+    "evaluation": {
+      "checkpoint_val_macro_f1": 0.5586666666666666,
+      "best_epoch_metrics": null,
+      "test_metrics": null,
+      "training_history": [],
+      "source_notebook": null
+    },
+    "vocabulary": [
+      "computer",
+      "before",
+      "who",
+      "corn",
+      "brother",
+      "man",
+      "thin",
+      "family",
+      "thursday",
+      "bed",
+      "graduate",
+      "environment",
+      "example",
+      "bowling",
+      "change",
+      "cool",
+      "basketball",
+      "help",
+      "woman",
+      "learn",
+      "mother",
+      "cousin",
+      "tall",
+      "candy",
+      "dark",
+      "different",
+      "play",
+      "son",
+      "later",
+      "doctor",
+      "drink",
+      "government",
+      "hat",
+      "hearing",
+      "hot",
+      "last",
+      "no",
+      "orange",
+      "paper",
+      "short",
+      "study",
+      "pink",
+      "check",
+      "beard",
+      "why",
+      "apple",
+      "call",
+      "write",
+      "trade",
+      "because"
+    ]
+  }
+}

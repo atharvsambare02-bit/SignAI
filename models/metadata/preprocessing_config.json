@@ -1,0 +1,22 @@
+{
+    "dataset": "WLASL300_custom_frequency_selected",
+    "num_classes": 300,
+    "num_videos": 2172,
+    "num_frames": 16,
+    "modalities": [
+        "hands",
+        "pose",
+        "face",
+        "blendshapes"
+    ],
+    "hand_normalization": "wrist_relative_and_palm_scale",
+    "pose_normalization": "hip_centered_and_torso_scaled",
+    "face_normalization": "eye_centered_and_inter_eye_scaled",
+    "blendshapes_normalization": "original_0_to_1_range",
+    "missing_detection_handling": "zero_filled_with_presence_masks",
+    "splits": {
+        "train": 1536,
+        "val": 355,
+        "test": 281
+    }
+}

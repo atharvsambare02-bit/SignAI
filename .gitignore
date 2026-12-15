@@ -1,0 +1,42 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Environment & runtime logs
+.env
+backend/data/analytics_events.json
+*.log
+
+# OS artifacts
+.DS_Store
+
+# WLASL datasets and extracted data
+archive/
+data/
+datasets/
+
+# Python model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# Frontend dependencies
+node_modules/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Temporary files
+*.save
+*.bak
+*.tsbuildinfo

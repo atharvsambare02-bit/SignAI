@@ -1,0 +1,14 @@
+{
+    "dataset": "WLASL300",
+    "source": "WLASL",
+    "number_of_classes": 300,
+    "number_of_instances": 2654,
+    "class_selection": "Top 300 by annotation count",
+    "label_mapping": "class_to_idx.json",
+    "splits": [
+        "train",
+        "val",
+        "test"
+    ],
+    "video_format": "mp4"
+}
